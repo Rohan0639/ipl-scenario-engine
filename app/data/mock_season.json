@@ -1,0 +1,31 @@
+{
+  "standings": {
+    "teams": [
+      {"team_id": "RR", "played": 12, "wins": 8, "losses": 4, "points": 16, "nrr": 0.45, "status": "active"},
+      {"team_id": "KKR", "played": 12, "wins": 8, "losses": 4, "points": 16, "nrr": 1.05, "status": "active"},
+      {"team_id": "CSK", "played": 12, "wins": 7, "losses": 5, "points": 14, "nrr": 0.55, "status": "active"},
+      {"team_id": "SRH", "played": 12, "wins": 7, "losses": 5, "points": 14, "nrr": 0.40, "status": "active"},
+      {"team_id": "RCB", "played": 12, "wins": 6, "losses": 6, "points": 12, "nrr": 0.38, "status": "active"},
+      {"team_id": "DC", "played": 12, "wins": 6, "losses": 6, "points": 12, "nrr": -0.31, "status": "active"},
+      {"team_id": "LSG", "played": 12, "wins": 6, "losses": 6, "points": 12, "nrr": -0.76, "status": "active"},
+      {"team_id": "GT", "played": 12, "wins": 5, "losses": 7, "points": 10, "nrr": -1.06, "status": "active"},
+      {"team_id": "MI", "played": 12, "wins": 4, "losses": 8, "points": 8, "nrr": -0.21, "status": "active"},
+      {"team_id": "PBKS", "played": 12, "wins": 3, "losses": 9, "points": 6, "nrr": -0.42, "status": "active"}
+    ],
+    "last_updated": "2024-05-15T00:00:00Z"
+  },
+  "fixtures": {
+    "matches": [
+      {"match_id": "M61", "team_a": "CSK", "team_b": "RR", "date_time": "2024-05-16T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M62", "team_a": "RCB", "team_b": "DC", "date_time": "2024-05-17T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M63", "team_a": "GT", "team_b": "KKR", "date_time": "2024-05-18T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M64", "team_a": "DC", "team_b": "LSG", "date_time": "2024-05-19T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M65", "team_a": "RR", "team_b": "PBKS", "date_time": "2024-05-20T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M66", "team_a": "SRH", "team_b": "GT", "date_time": "2024-05-21T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M67", "team_a": "MI", "team_b": "LSG", "date_time": "2024-05-22T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M68", "team_a": "RCB", "team_b": "CSK", "date_time": "2024-05-23T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M69", "team_a": "SRH", "team_b": "PBKS", "date_time": "2024-05-24T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M70", "team_a": "RR", "team_b": "KKR", "date_time": "2024-05-25T14:00:00Z", "status": "upcoming", "locked": false}
+    ]
+  }
+}
