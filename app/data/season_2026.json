@@ -1,0 +1,53 @@
+{
+  "_note": "IPL 2026 standings after Match 39 (DC vs RCB, 27-Apr-2026). Matches 40-70 are remaining.",
+  "standings": {
+    "last_updated": "2026-04-27T23:59:00Z",
+    "teams": [
+      {"team_id": "PBKS", "played": 7, "wins": 6, "losses": 0, "points": 13, "nrr":  1.333, "status": "active"},
+      {"team_id": "RCB",  "played": 8, "wins": 6, "losses": 2, "points": 12, "nrr":  1.919, "status": "active"},
+      {"team_id": "SRH",  "played": 8, "wins": 5, "losses": 3, "points": 10, "nrr":  0.815, "status": "active"},
+      {"team_id": "RR",   "played": 8, "wins": 5, "losses": 3, "points": 10, "nrr":  0.602, "status": "active"},
+      {"team_id": "GT",   "played": 8, "wins": 4, "losses": 4, "points":  8, "nrr": -0.475, "status": "active"},
+      {"team_id": "CSK",  "played": 8, "wins": 3, "losses": 5, "points":  6, "nrr": -0.121, "status": "active"},
+      {"team_id": "DC",   "played": 8, "wins": 3, "losses": 5, "points":  6, "nrr": -1.060, "status": "active"},
+      {"team_id": "KKR",  "played": 8, "wins": 2, "losses": 5, "points":  5, "nrr": -0.751, "status": "active"},
+      {"team_id": "MI",   "played": 7, "wins": 2, "losses": 5, "points":  4, "nrr": -0.736, "status": "active"},
+      {"team_id": "LSG",  "played": 8, "wins": 2, "losses": 6, "points":  4, "nrr": -1.106, "status": "active"}
+    ]
+  },
+  "fixtures": {
+    "matches": [
+      {"match_id": "M40", "team_a": "PBKS", "team_b": "RR",   "date_time": "2026-04-28T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M41", "team_a": "MI",   "team_b": "SRH",  "date_time": "2026-04-29T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M42", "team_a": "GT",   "team_b": "RCB",  "date_time": "2026-04-30T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M43", "team_a": "RR",   "team_b": "DC",   "date_time": "2026-05-01T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M44", "team_a": "CSK",  "team_b": "MI",   "date_time": "2026-05-02T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M45", "team_a": "SRH",  "team_b": "KKR",  "date_time": "2026-05-03T10:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M46", "team_a": "GT",   "team_b": "PBKS", "date_time": "2026-05-03T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M47", "team_a": "MI",   "team_b": "LSG",  "date_time": "2026-05-04T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M48", "team_a": "DC",   "team_b": "CSK",  "date_time": "2026-05-05T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M49", "team_a": "SRH",  "team_b": "PBKS", "date_time": "2026-05-06T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M50", "team_a": "LSG",  "team_b": "RCB",  "date_time": "2026-05-07T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M51", "team_a": "DC",   "team_b": "KKR",  "date_time": "2026-05-08T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M52", "team_a": "RR",   "team_b": "GT",   "date_time": "2026-05-09T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M53", "team_a": "CSK",  "team_b": "LSG",  "date_time": "2026-05-10T10:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M54", "team_a": "RCB",  "team_b": "MI",   "date_time": "2026-05-10T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M55", "team_a": "PBKS", "team_b": "DC",   "date_time": "2026-05-11T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M56", "team_a": "GT",   "team_b": "SRH",  "date_time": "2026-05-12T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M57", "team_a": "RCB",  "team_b": "KKR",  "date_time": "2026-05-13T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M58", "team_a": "PBKS", "team_b": "MI",   "date_time": "2026-05-14T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M59", "team_a": "LSG",  "team_b": "CSK",  "date_time": "2026-05-15T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M60", "team_a": "KKR",  "team_b": "GT",   "date_time": "2026-05-16T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M61", "team_a": "PBKS", "team_b": "RCB",  "date_time": "2026-05-17T10:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M62", "team_a": "DC",   "team_b": "RR",   "date_time": "2026-05-17T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M63", "team_a": "CSK",  "team_b": "SRH",  "date_time": "2026-05-18T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M64", "team_a": "RR",   "team_b": "LSG",  "date_time": "2026-05-19T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M65", "team_a": "KKR",  "team_b": "MI",   "date_time": "2026-05-20T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M66", "team_a": "GT",   "team_b": "CSK",  "date_time": "2026-05-21T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M67", "team_a": "SRH",  "team_b": "RCB",  "date_time": "2026-05-22T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M68", "team_a": "LSG",  "team_b": "PBKS", "date_time": "2026-05-23T14:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M69", "team_a": "MI",   "team_b": "RR",   "date_time": "2026-05-24T10:00:00Z", "status": "upcoming", "locked": false},
+      {"match_id": "M70", "team_a": "KKR",  "team_b": "DC",   "date_time": "2026-05-24T14:00:00Z", "status": "upcoming", "locked": false}
+    ]
+  }
+}

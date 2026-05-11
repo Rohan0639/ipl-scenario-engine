@@ -1,18 +1,193 @@
 @import "tailwindcss";
 
+/* ── IPL Design System ──────────────────────────────────── */
 :root {
-  --background: #0f172a;
-  --foreground: #f8fafc;
-  --card: #1e293b;
-  --card-foreground: #f8fafc;
-  --primary: #3b82f6;
-  --primary-foreground: #ffffff;
-  --border: #334155;
-  --accent: #22d3ee;
+  --bg-deep:       #0a0f1d;
+  --bg-base:       #111827;
+  --bg-card:       #1a2235;
+  --bg-card-hover: #1e293b;
+  --bg-elevated:   #2d3748;
+
+  --border:        rgba(148, 163, 184, 0.1);
+  --border-bright: rgba(148, 163, 184, 0.2);
+
+  --gold:          #eab308;
+  --gold-dim:      #ca8a04;
+  --emerald:       #059669;
+  --rose:          #dc2626;
+  --blue-vivid:    #2563eb;
+  --blue-light:    #60a5fa;
+  --cyan:          #0891b2;
+  --purple:        #7c3aed;
+
+  --text-primary:  #f1f5f9;
+  --text-secondary:#94a3b8;
+  --text-dim:      #64748b;
+
+  /* IPL team accent palette - Toned down */
+  --team-PBKS: #be123c;
+  --team-RCB:  #991b1b;
+  --team-SRH:  #ea580c;
+  --team-RR:   #6d28d9;
+  --team-GT:   #0d9488;
+  --team-CSK:  #ca8a04;
+  --team-DC:   #1d4ed8;
+  --team-KKR:  #581c87;
+  --team-MI:   #2563eb;
+  --team-LSG:  #059669;
+
+  /* background */
+  --background: var(--bg-deep);
+  --foreground: var(--text-primary);
+  --card: var(--bg-card);
+  --border-color: var(--border);
 }
 
+* { box-sizing: border-box; }
+
 body {
-  background-color: var(--background);
-  color: var(--foreground);
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
+
+/* ── Stadium backdrop ───────────────────────────────────── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(59,130,246,0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(245,166,35,0.06) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Typography ─────────────────────────────────────────── */
+.font-display { font-family: 'Rajdhani', sans-serif; }
+
+/* ── Scoreboard card ────────────────────────────────────── */
+.scorecard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.04);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.scorecard:hover {
+  border-color: var(--border-bright);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.06);
+}
+
+/* ── Nav tabs ───────────────────────────────────────────── */
+.nav-tab {
+  position: relative;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.2s;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.nav-tab::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  border-radius: 2px 2px 0 0;
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+.nav-tab:hover { color: var(--text-primary); }
+.nav-tab.active { color: var(--gold); }
+.nav-tab.active::after { transform: scaleX(1); }
+
+/* ── Playoff zone row ───────────────────────────────────── */
+.playoff-row {
+  background: linear-gradient(90deg, rgba(59,130,246,0.06) 0%, transparent 60%);
+  border-left: 3px solid var(--blue-vivid);
+}
+
+/* ── Live pulse ─────────────────────────────────────────── */
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+.live-dot { animation: live-pulse 1.4s ease-in-out infinite; }
+
+/* ── Score tick animation ───────────────────────────────── */
+@keyframes tick-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.tick-in { animation: tick-in 0.35s ease forwards; }
+
+/* ── Spinner ────────────────────────────────────────────── */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { animation: spin 0.8s linear infinite; }
+
+/* ── Form dots ──────────────────────────────────────────── */
+.form-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.form-W { background: var(--emerald); box-shadow: 0 0 6px rgba(16,185,129,0.6); }
+.form-L { background: var(--rose);    box-shadow: 0 0 6px rgba(244,63,94,0.4); }
+.form-N { background: var(--text-dim); }
+
+/* ── Outcome row ────────────────────────────────────────── */
+.outcome-row {
+  transition: background 0.15s, transform 0.15s;
+}
+.outcome-row:hover {
+  background: rgba(99,158,255,0.06);
+  transform: translateX(3px);
+}
+
+/* ── Gradient button ────────────────────────────────────── */
+.btn-primary {
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #3b82f6 100%);
+  box-shadow: 0 4px 20px rgba(59,130,246,0.35), inset 0 1px 0 rgba(255,255,255,0.1);
+  transition: box-shadow 0.2s, transform 0.1s, opacity 0.2s;
+}
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 6px 28px rgba(59,130,246,0.5), inset 0 1px 0 rgba(255,255,255,0.15);
+  transform: translateY(-1px);
+}
+.btn-primary:active:not(:disabled) { transform: scale(0.98); }
+.btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* ── NRR bar ────────────────────────────────────────────── */
+.nrr-bar-track {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255,255,255,0.07);
+  overflow: hidden;
+  width: 64px;
+}
+.nrr-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+/* ── Select / Input ─────────────────────────────────────── */
+select, input[type=range] { outline: none; }
+select:focus { ring: 2px; ring-color: var(--blue-vivid); }
+
+/* ── Scrollbar ──────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bg-elevated); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-bright); }
+
+/* ── Smooth tab panel transitions ──────────────────────── */
+.tab-panel { animation: tick-in 0.3s ease; }
